@@ -1,0 +1,66 @@
+{
+  "info": {
+    "name": "Dialog Service",
+    "_postman_id": "5d3f2f2a-8f5a-4a3a-9f0d-aaaa0000bbbb",
+    "description": "Коллекция для проверки сервиса диалогов (SQL ↔ Tarantool UDF ↔ Memory).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/health", "host": ["{{baseUrl}}"], "path": ["health"] }
+      }
+    },
+    {
+      "name": "Send message",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "X-User-ID", "value": "{{currentUserId}}" }
+        ],
+        "url": { "raw": "{{baseUrl}}/dialog/{{peerId}}/send", "host": ["{{baseUrl}}"], "path": ["dialog", "{{peerId}}", "send"] },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"text\": \"Привет из Postman\"\n}"
+        }
+      }
+    },
+    {
+      "name": "List dialog",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "X-User-ID", "value": "{{currentUserId}}" }],
+        "url": {
+          "raw": "{{baseUrl}}/dialog/{{peerId}}/list?limit={{limit}}&offset={{offset}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["dialog", "{{peerId}}", "list"],
+          "query": [
+            { "key": "limit", "value": "{{limit}}" },
+            { "key": "offset", "value": "{{offset}}" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "List my dialogs",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "X-User-ID", "value": "{{currentUserId}}" }],
+        "url": {
+          "raw": "{{baseUrl}}/dialogs?limit={{limit}}&offset={{offset}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["dialogs"],
+          "query": [
+            { "key": "limit", "value": "{{limit}}" },
+            { "key": "offset", "value": "{{offset}}" }
+          ]
+        }
+      }
+    }
+  ],
+  "variable": []
+}

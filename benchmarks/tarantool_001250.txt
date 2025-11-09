@@ -1,0 +1,63 @@
+=== Benchmark Init ===
+Users loaded:  100
+Tokens loaded: 100
+First user:  ed5810b9-003b-43c3-9122-bcf823659a76
+First token: e7e5ae80-0463-4cf8-af7d-9ae830333e8e
+=== Benchmark Init ===
+Users loaded:  100
+Tokens loaded: 100
+First user:  ed5810b9-003b-43c3-9122-bcf823659a76
+First token: e7e5ae80-0463-4cf8-af7d-9ae830333e8e
+=== Benchmark Init ===
+Users loaded:  100
+Tokens loaded: 100
+First user:  ed5810b9-003b-43c3-9122-bcf823659a76
+First token: e7e5ae80-0463-4cf8-af7d-9ae830333e8e
+=== Benchmark Init ===
+Users loaded:  100
+Tokens loaded: 100
+First user:  ed5810b9-003b-43c3-9122-bcf823659a76
+First token: e7e5ae80-0463-4cf8-af7d-9ae830333e8e
+=== Benchmark Init ===
+Users loaded:  100
+Tokens loaded: 100
+First user:  ed5810b9-003b-43c3-9122-bcf823659a76
+First token: e7e5ae80-0463-4cf8-af7d-9ae830333e8e
+=== Benchmark Init ===
+Users loaded:  100
+Tokens loaded: 100
+First user:  ed5810b9-003b-43c3-9122-bcf823659a76
+First token: e7e5ae80-0463-4cf8-af7d-9ae830333e8e
+=== Benchmark Init ===
+Users loaded:  100
+Tokens loaded: 100
+First user:  ed5810b9-003b-43c3-9122-bcf823659a76
+First token: e7e5ae80-0463-4cf8-af7d-9ae830333e8e
+=== Benchmark Init ===
+Users loaded:  100
+Tokens loaded: 100
+First user:  ed5810b9-003b-43c3-9122-bcf823659a76
+First token: e7e5ae80-0463-4cf8-af7d-9ae830333e8e
+Running 1m test @ http://localhost:8080
+  8 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    18.27ms  140.69ms   1.96s    99.02%
+    Req/Sec    15.64     53.77   530.00     96.55%
+  Latency Distribution
+     50%    1.08ms
+     75%    2.19ms
+     90%   17.92ms
+     99%   81.45ms
+  2712 requests in 1.00m, 390.74KB read
+  Socket errors: connect 0, read 0, write 0, timeout 772
+  Non-2xx or 3xx responses: 962
+Requests/sec:     45.13
+Transfer/sec:      6.50KB
+
+=== Benchmark Results ===
+OK: 1750, ERR: 962
+Routes: send=991, list=960, dialogs=962
+
+Status histogram (common codes):
+  200: 1750
+  404: 962
